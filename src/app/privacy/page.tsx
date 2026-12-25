@@ -75,12 +75,13 @@ export default function Privacy() {
       <h2>Keeping and deleting it</h2>
       <p>
         Online details are kept while you have an account. To delete it, open Settings in the app and choose{" "}
-        <strong>Delete account</strong>. That removes your sign-in, profile, friends, friend code and invitations
-        straight away.
+        <strong>Delete account</strong>. That removes your sign-in, profile, friends, friend code and the invitations
+        you&rsquo;ve received. It also takes you out of every convoy you were in. The convoy itself stays, without your
+        call sign, ship or account ID, because other pilots flew in it too.
       </p>
       <p>
-        Records of past convoys aren&rsquo;t removed automatically, because other pilots were in them. They hold your
-        call sign, ship and account ID. Email us and we&rsquo;ll remove yours.
+        Invitations you&rsquo;ve sent show your call sign until your friend answers or clears them. Email us if you want
+        one removed sooner.
       </p>
       <p>Deleting the app removes what was stored on that device.</p>
 
