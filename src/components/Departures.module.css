@@ -1,0 +1,43 @@
+.section {
+  padding: clamp(80px, 11vw, 160px) var(--gutter);
+  background: var(--ink);
+}
+
+.board {
+  margin: clamp(28px, 4vw, 60px) 0 32px;
+  padding: 0;
+  list-style: none;
+  border-bottom: 3px solid var(--panel-light);
+}
+
+.board li {
+  display: grid;
+  grid-template-columns: 2.4ch minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 0 clamp(20px, 4vw, 70px);
+  align-items: baseline;
+  padding: clamp(12px, 1.5vw, 22px) 0;
+  border-top: 3px solid var(--panel-light);
+  font: 400 clamp(27px, 4.1vw, 62px) / 1.1 var(--display);
+}
+
+.minutes {
+  color: var(--amber);
+  font-family: var(--instrument);
+  font-weight: 500;
+}
+
+.note {
+  color: var(--bevel);
+  font: 500 clamp(16px, 0.5vw + 13px, 20px) / 1.4 var(--body);
+}
+
+@media (max-width: 700px) {
+  .board li {
+    grid-template-columns: 2.4ch minmax(0, 1fr);
+    gap: 4px 18px;
+  }
+
+  .note {
+    grid-column: 2;
+  }
+}

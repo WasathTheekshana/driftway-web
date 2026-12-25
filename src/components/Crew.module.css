@@ -1,0 +1,146 @@
+.section {
+  padding-top: clamp(80px, 11vw, 160px);
+  background: linear-gradient(var(--suit) 0 68%, #c9633a 68% 84%, #a84a55 84%);
+  color: var(--ink);
+  overflow: clip;
+}
+
+.head {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 28px clamp(32px, 6vw, 110px);
+  align-items: end;
+  padding: 0 var(--gutter);
+}
+
+.head p {
+  margin-bottom: 26px;
+}
+
+.sky {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  height: clamp(300px, 36vw, 560px);
+  padding: 0 var(--gutter);
+  list-style: none;
+}
+
+.sky::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 74px;
+  background: var(--panel-light);
+  border-top: 3px solid var(--ink);
+}
+
+.sky li {
+  position: relative;
+  z-index: 1;
+}
+
+.craft {
+  position: absolute;
+  inset: auto 0 40px;
+  display: grid;
+  justify-items: center;
+  align-items: end;
+  transform: translateY(calc(var(--lift) * -1));
+  transition: transform 1100ms var(--ease-out);
+}
+
+.sky li:nth-child(1) {
+  --lift: clamp(90px, 9vw, 150px);
+}
+
+.sky li:nth-child(2) {
+  --lift: clamp(150px, 17vw, 270px);
+}
+
+.sky li:nth-child(3) {
+  --lift: clamp(100px, 10vw, 170px);
+}
+
+.sky li:nth-child(4) {
+  --lift: clamp(130px, 15vw, 240px);
+}
+
+.craft img {
+  grid-area: 1 / 1;
+  width: 78%;
+  height: auto;
+}
+
+.craft img:last-child {
+  width: 98%;
+  opacity: 0;
+}
+
+.section[data-down="true"] .craft {
+  transform: none;
+  transition: transform 620ms cubic-bezier(0.5, 0, 0.9, 0.5);
+}
+
+.section[data-down="true"] .craft img {
+  animation: vanish 60ms 560ms forwards;
+}
+
+.section[data-down="true"] .craft img:last-child {
+  animation: appear 60ms 560ms forwards;
+}
+
+/* Otto goes first, then everyone else. */
+.section[data-down="true"] li:not(:first-child) .craft {
+  transition-delay: 260ms;
+}
+
+.section[data-down="true"] li:not(:first-child) .craft img {
+  animation-delay: 820ms;
+}
+
+.pilot {
+  position: absolute;
+  inset: auto 0 14px;
+  color: var(--paper);
+  font-size: 17px;
+  font-weight: 700;
+  text-align: center;
+}
+
+@keyframes vanish {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes appear {
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .craft {
+    transition: none !important;
+  }
+}
+
+@media (max-width: 820px) {
+  .head {
+    grid-template-columns: 1fr;
+  }
+
+  .sky {
+    padding: 0 8px;
+  }
+
+  .craft img {
+    width: 96%;
+  }
+
+  .craft img:last-child {
+    width: 112%;
+    max-width: none;
+  }
+}

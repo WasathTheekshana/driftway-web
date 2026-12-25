@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="72" viewBox="-62 -64 124 72">
+  <g id="wingFar">
+    <path d="M-34 -26 L-6 -26 L-26 -37 L-37 -37 Z" fill="#C4BE92" stroke="#0E1220" stroke-width="1.6" stroke-linejoin="round"/>
+  </g>
+  <g id="engines">
+    <path d="M-44 -33 L-52 -35.5 L-52 -25.5 L-44 -28 Z" fill="#3A4B60" stroke="#0E1220" stroke-width="1.5" stroke-linejoin="round"/>
+    <ellipse cx="-52" cy="-30.5" rx="1.7" ry="5" fill="#0E1220"/>
+    <path d="M-44 -26 L-52 -28 L-52 -18 L-44 -20 Z" fill="#2B3D51" stroke="#0E1220" stroke-width="1.5" stroke-linejoin="round"/>
+    <ellipse cx="-52" cy="-23" rx="1.7" ry="5" fill="#0E1220"/>
+  </g>
+  <g id="hull">
+    <path d="M-44 -14 L-44 -32 Q-44 -36 -40 -36 L18 -36 Q34 -36 46 -26 Q52 -21 50 -17 Q48 -14 42 -14 Z" fill="#E6E0B5"/>
+    <path d="M-44 -18.5 L47.5 -18.5 Q49 -15.5 42 -14 L-44 -14 Z" fill="#2B3D51"/>
+    <path d="M-44 -24.5 L42.5 -24.5 L46.5 -21 L-44 -21 Z" fill="#E07B39"/>
+    <path d="M-30 -36 L-30 -24.5 M-6 -36 L-6 -24.5 M10 -36 L10 -24.5" stroke="#0E1220" stroke-width="1" opacity="0.45"/>
+    <path d="M-28 -33 L-8 -33" stroke="#C4BE92" stroke-width="1.2"/>
+    <path d="M24 -34 L34 -33 Q40 -30 43 -27 L30 -27 Z" fill="#8FE9F2" stroke="#0E1220" stroke-width="1.3" stroke-linejoin="round"/>
+    <path d="M31.5 -33.3 L33.5 -27" stroke="#0E1220" stroke-width="1.1"/>
+    <path d="M26.5 -32 L28 -29" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M-40 -34 L16 -34" stroke="#F6F1D2" stroke-width="1.6" stroke-linecap="round"/>
+    <circle cx="45" cy="-23.5" r="1" fill="#0E1220"/><circle cx="42" cy="-28" r="1" fill="#0E1220"/>
+    <path d="M-44 -14 L-44 -32 Q-44 -36 -40 -36 L18 -36 Q34 -36 46 -26 Q52 -21 50 -17 Q48 -14 42 -14 Z" fill="none" stroke="#0E1220" stroke-width="1.8" stroke-linejoin="round"/>
+  </g>
+  <g id="fin">
+    <path d="M-44 -35 L-30 -36 L-38 -54 L-46 -54 Z" fill="#E6E0B5" stroke="#0E1220" stroke-width="1.7" stroke-linejoin="round"/>
+    <path d="M-45.2 -49 L-36 -49.5 L-34.4 -45.5 L-44.6 -45.3 Z" fill="#E5564B"/>
+    <path d="M-41 -52 L-43 -37" stroke="#C4BE92" stroke-width="1.4"/>
+  </g>
+  <g id="wingNear">
+    <path d="M-38 -20 L2 -20 L-22 -8 L-40 -8 Z" fill="#E6E0B5"/>
+    <path d="M-39 -13 L-12 -13 L-22 -8 L-40 -8 Z" fill="#C4BE92"/>
+    <path d="M-31 -18 L-19 -18 L-23 -15 L-35 -15 Z" fill="#E07B39"/>
+    <path d="M2 -20 L-22 -8" stroke="#2B3D51" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M-38 -20 L2 -20 L-22 -8 L-40 -8 Z" fill="none" stroke="#0E1220" stroke-width="1.7" stroke-linejoin="round"/>
+    <circle cx="-38" cy="-9.6" r="1.4" fill="#7DFFA0"/>
+  </g>
+</svg>

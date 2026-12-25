@@ -1,0 +1,87 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  height: var(--header);
+  padding: 0 var(--gutter);
+  background: var(--hull);
+  border-bottom: 3px solid var(--ink);
+  box-shadow: inset 0 2px 0 var(--panel-light);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font: 400 20px/1 var(--display);
+  text-decoration: none;
+}
+
+.mark {
+  width: 32px;
+  height: 32px;
+}
+
+.nav {
+  display: flex;
+  gap: 26px;
+  margin-left: auto;
+  font-size: 16px;
+}
+
+.nav a {
+  padding: 10px 0;
+  text-decoration: none;
+}
+
+.status {
+  color: var(--amber);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* The route line, drawn across the page as you read. */
+.progress {
+  position: absolute;
+  inset: auto 0 -3px;
+  height: 3px;
+  background: var(--amber);
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+@supports (animation-timeline: scroll()) {
+  .progress {
+    animation: travel linear both;
+    animation-timeline: scroll(root);
+  }
+}
+
+@keyframes travel {
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@media (hover: hover) {
+  .nav a:hover {
+    text-decoration: underline;
+  }
+}
+
+@media (max-width: 700px) {
+  .header {
+    gap: 18px;
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .status {
+    margin-left: auto;
+  }
+}

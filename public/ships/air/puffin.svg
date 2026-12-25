@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="-40 -72 80 80">
+  <g id="legBack">
+    <path d="M0 -20 L0 -5" stroke="#0E1220" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M0 -20 L0 -5" stroke="#3A4B60" stroke-width="2"/>
+    <ellipse cx="0" cy="-4" rx="5" ry="2" fill="#2B3D51" stroke="#0E1220" stroke-width="1.4"/>
+  </g>
+  <g id="legL">
+    <path d="M-12 -20 L-26 -3" stroke="#0E1220" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-12 -20 L-26 -3" stroke="#8EA6BE" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M-21 -13 L-14 -15" stroke="#0E1220" stroke-width="1.5"/>
+    <ellipse cx="-27" cy="-1.5" rx="6.5" ry="2.4" fill="#3A4B60" stroke="#0E1220" stroke-width="1.5"/>
+  </g>
+  <g id="legR">
+    <path d="M12 -20 L26 -3" stroke="#0E1220" stroke-width="5" stroke-linecap="round"/>
+    <path d="M12 -20 L26 -3" stroke="#8EA6BE" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M21 -13 L14 -15" stroke="#0E1220" stroke-width="1.5"/>
+    <ellipse cx="27" cy="-1.5" rx="6.5" ry="2.4" fill="#3A4B60" stroke="#0E1220" stroke-width="1.5"/>
+  </g>
+  <g id="body">
+    <path d="M-17 -24 L17 -24 L13 -14 L-13 -14 Z" fill="#2B3D51" stroke="#0E1220" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M5 -24 L17 -24 L13 -14 L4 -14 Z" fill="#1A2638"/>
+    <ellipse cx="0" cy="-14" rx="10" ry="2.6" fill="#0E1220"/>
+    <rect x="-27.5" y="-38" width="5" height="6" rx="1" fill="#2B3D51" stroke="#0E1220" stroke-width="1.3"/>
+    <rect x="22.5" y="-38" width="5" height="6" rx="1" fill="#1A2638" stroke="#0E1220" stroke-width="1.3"/>
+    <ellipse cx="0" cy="-34" rx="25" ry="15" fill="#E6E0B5"/>
+    <path d="M-22 -26.9 A25 15 0 0 0 22 -26.9 Q0 -24 -22 -26.9 Z" fill="#C4BE92"/>
+    <path d="M14 -46.3 A25 15 0 0 1 25 -34 A25 15 0 0 1 22 -26.9 Q18 -36 14 -46.3 Z" fill="#C4BE92"/>
+    <path d="M-24 -36.5 Q0 -30.5 24 -36.5 L24 -32 Q0 -26 -24 -32 Z" fill="#E07B39" stroke="#0E1220" stroke-width="1.2"/>
+    <circle cx="-16" cy="-32.6" r="0.9" fill="#0E1220"/><circle cx="-8" cy="-31.5" r="0.9" fill="#0E1220"/>
+    <circle cx="0" cy="-31.2" r="0.9" fill="#0E1220"/><circle cx="8" cy="-31.5" r="0.9" fill="#0E1220"/>
+    <circle cx="16" cy="-32.6" r="0.9" fill="#0E1220"/>
+    <ellipse cx="0" cy="-34" rx="25" ry="15" fill="none" stroke="#0E1220" stroke-width="1.8"/>
+    <path d="M-18 -42.5 Q-10 -47 2 -47.6" stroke="#F6F1D2" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <circle cx="-19" cy="-38.5" r="2.1" fill="#7DFFA0" stroke="#0E1220" stroke-width="1"/>
+    <path d="M-6 -24.5 L-2 -27 M2 -27 L6 -24.5" stroke="#8EA6BE" stroke-width="1.2" stroke-linecap="round"/>
+  </g>
+  <g id="canopy">
+    <ellipse cx="0" cy="-45" rx="15.5" ry="4" fill="#3A4B60" stroke="#0E1220" stroke-width="1.6"/>
+    <path d="M-14 -45 C-14 -62 14 -62 14 -45 Z" fill="#8FE9F2"/>
+    <path d="M6 -45 C9 -50 9 -55 6 -58.4 C11 -57 14 -52 14 -45 Z" fill="#4FA9B8"/>
+    <path d="M-6 -45 L-6 -51 Q-6 -54 -3 -54 L1 -54 Q3 -54 3 -51 L3 -45 Z" fill="#2B3D51" opacity="0.75"/>
+    <path d="M-14 -45 C-14 -62 14 -62 14 -45 Z" fill="none" stroke="#0E1220" stroke-width="1.8"/>
+    <path d="M-9.5 -49 Q-8.5 -55 -3.5 -57.2" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.9"/>
+    <circle cx="-10.6" cy="-46.6" r="1" fill="#FFFFFF"/>
+  </g>
+  <g id="antenna">
+    <path d="M9 -56 L16 -67" stroke="#0E1220" stroke-width="1.6" stroke-linecap="round"/>
+    <circle cx="16.6" cy="-68" r="2.4" fill="#E5564B" stroke="#0E1220" stroke-width="1"/>
+  </g>
+</svg>

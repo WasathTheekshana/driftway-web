@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="124" viewBox="-112 -116 224 124">
+  <ellipse id="shadow" cx="0" cy="0" rx="92" ry="7.5" fill="#0E1220" opacity="0.35"/>
+  <g id="wingFar">
+    <path d="M14 -74 L44 -74 L58 -106 L28 -106 Z" fill="#22304A"/>
+    <path d="M21 -90 L51 -90 M24 -98 L54 -98 M18 -82 L48 -82 M24 -74 L38 -106 M34 -74 L48 -106" stroke="#4FA9B8" stroke-width="0.9" opacity="0.7"/>
+    <path d="M14 -74 L44 -74 L58 -106 L28 -106 Z" fill="none" stroke="#0E1220" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M27 -74 L33 -88" stroke="#0E1220" stroke-width="2.4"/>
+  </g>
+  <g id="ringBack">
+    <ellipse cx="-14" cy="-58" rx="11" ry="44" fill="none" stroke="#0E1220" stroke-width="9"/>
+    <ellipse cx="-14" cy="-58" rx="11" ry="44" fill="none" stroke="#8A949C" stroke-width="5.6"/>
+    <rect x="-21" y="-108" width="14" height="9" rx="2" fill="#E07B39" stroke="#0E1220" stroke-width="1.4"/>
+    <rect x="-18" y="-106" width="3" height="3" fill="#8FE9F2"/><rect x="-13" y="-106" width="3" height="3" fill="#8FE9F2"/>
+    <rect x="-21" y="-18" width="14" height="9" rx="2" fill="#E07B39" stroke="#0E1220" stroke-width="1.4"/>
+  </g>
+  <g id="engine">
+    <path d="M-80 -70 L-94 -74 L-94 -42 L-80 -46 Z" fill="#3A4B60" stroke="#0E1220" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M-87 -72 L-87 -44" stroke="#8EA6BE" stroke-width="1" opacity="0.6"/>
+    <ellipse cx="-94" cy="-58" rx="2.4" ry="16" fill="#0E1220"/>
+  </g>
+  <g id="hull">
+    <path d="M-80 -46 L-80 -70 Q-80 -74 -76 -74 L60 -74 Q80 -74 94 -58 Q80 -42 60 -42 L-76 -42 Q-80 -42 -80 -46 Z" fill="#C9D1D6"/>
+    <path d="M-80 -50 L85.5 -50 Q76 -42 60 -42 L-76 -42 Q-80 -42 -80 -46 Z" fill="#8A949C"/>
+    <path d="M-80 -61 L91 -61 L93 -58.5 L-80 -58.5 Z" fill="#E5564B"/>
+    <path d="M70 -71 Q84 -67 90 -61.5 L74 -61.5 Z" fill="#8FE9F2" stroke="#0E1220" stroke-width="1.2" stroke-linejoin="round"/>
+    <path d="M78 -69 L80 -62" stroke="#0E1220" stroke-width="1"/>
+    <path d="M-60 -74 L-60 -50 M-36 -74 L-36 -50 M20 -74 L20 -50 M44 -74 L44 -50" stroke="#0E1220" stroke-width="1" opacity="0.4"/>
+    <rect x="-56" y="-70" width="14" height="6" rx="1" fill="#2B3D51" stroke="#0E1220" stroke-width="1"/>
+    <circle cx="28" cy="-67" r="2" fill="#8FE9F2" stroke="#0E1220" stroke-width="0.9"/>
+    <circle cx="36" cy="-67" r="2" fill="#8FE9F2" stroke="#0E1220" stroke-width="0.9"/>
+    <circle cx="52" cy="-67" r="2" fill="#8FE9F2" stroke="#0E1220" stroke-width="0.9"/>
+    <path d="M-76 -71.5 L58 -71.5" stroke="#EEF2F3" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M-80 -46 L-80 -70 Q-80 -74 -76 -74 L60 -74 Q80 -74 94 -58 Q80 -42 60 -42 L-76 -42 Q-80 -42 -80 -46 Z" fill="none" stroke="#0E1220" stroke-width="1.9" stroke-linejoin="round"/>
+    <circle cx="93" cy="-58" r="1.3" fill="#E5564B"/>
+  </g>
+  <g id="ringFront">
+    <path d="M-3.8 -74 A11 44 0 0 1 -3.8 -42" stroke="#0E1220" stroke-width="9" fill="none"/>
+    <path d="M-3.8 -74 A11 44 0 0 1 -3.8 -42" stroke="#B9C2C8" stroke-width="5.6" fill="none"/>
+    <path d="M-5 -66 L-1 -66 M-4.5 -50 L-0.8 -50" stroke="#0E1220" stroke-width="1"/>
+  </g>
+  <g id="dish">
+    <path d="M60 -74 L64 -86" stroke="#0E1220" stroke-width="3"/><path d="M60 -74 L64 -86" stroke="#8EA6BE" stroke-width="1.2"/>
+    <path d="M50 -88 Q64 -80 80 -95 Q66 -99 50 -88 Z" fill="#E6E0B5" stroke="#0E1220" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M64 -88 L70 -101" stroke="#0E1220" stroke-width="1.1"/>
+    <circle cx="70.4" cy="-102" r="1.6" fill="#E5564B"/>
+  </g>
+  <g id="wingNear">
+    <path d="M18 -42 L46 -42 L40 -26 L12 -26 Z" fill="#22304A"/>
+    <path d="M16 -34 L44 -34 M26 -42 L20 -26 M36 -42 L30 -26" stroke="#4FA9B8" stroke-width="0.9" opacity="0.7"/>
+    <path d="M18 -42 L46 -42 L40 -26 L12 -26 Z" fill="none" stroke="#0E1220" stroke-width="1.6" stroke-linejoin="round"/>
+  </g>
+  <g id="legs">
+    <path d="M-60 -42 L-68 -4 M50 -42 L56 -4" stroke="#0E1220" stroke-width="5.6" stroke-linecap="round"/>
+    <path d="M-60 -42 L-68 -4 M50 -42 L56 -4" stroke="#8EA6BE" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M-66 -20 L-60 -20 M52 -20 L58 -20" stroke="#0E1220" stroke-width="1.4"/>
+    <ellipse cx="-68.5" cy="-2.5" rx="9" ry="3" fill="#3A4B60" stroke="#0E1220" stroke-width="1.5"/>
+    <ellipse cx="56.5" cy="-2.5" rx="9" ry="3" fill="#3A4B60" stroke="#0E1220" stroke-width="1.5"/>
+  </g>
+</svg>

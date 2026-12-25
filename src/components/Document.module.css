@@ -1,0 +1,62 @@
+.page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr);
+  gap: 32px clamp(32px, 6vw, 100px);
+  align-items: start;
+  padding: clamp(56px, 8vw, 120px) var(--gutter);
+  background: url("/grain.svg"), var(--paper);
+  background-blend-mode: soft-light;
+  color: var(--ink);
+}
+
+.page header {
+  position: sticky;
+  top: calc(var(--header) + 40px);
+}
+
+.page h1 {
+  font-size: clamp(40px, 5vw, 76px);
+}
+
+.page header p {
+  margin-top: 18px;
+  font-size: 17px;
+}
+
+.body {
+  max-width: 41em;
+}
+
+.body h2 {
+  margin: 2.1em 0 0.6em;
+  font-size: clamp(22px, 1.9vw, 28px);
+  line-height: 1.2;
+}
+
+.body p + p,
+.body p + ul,
+.body ul + p {
+  margin-top: 1em;
+}
+
+.body > :first-child {
+  margin-top: 0;
+}
+
+.body ul {
+  padding-left: 1.15em;
+}
+
+.body li + li {
+  margin-top: 0.5em;
+}
+
+@media (max-width: 820px) {
+  .page {
+    grid-template-columns: 1fr;
+  }
+
+  .page header {
+    position: static;
+  }
+}
